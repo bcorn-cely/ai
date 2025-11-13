@@ -53,5 +53,8 @@ export async function createAgentUIStream<
     options: options as CALL_OPTIONS,
   });
 
-  return result.toUIMessageStream(uiMessageStreamOptions);
+  return result.toUIMessageStream({
+    ...uiMessageStreamOptions,
+    originalMessages: validatedMessages,
+  });
 }

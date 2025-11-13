@@ -213,7 +213,7 @@ describe('createAgentUIStreamResponse', () => {
     it('should return the UI message stream response', () => {
       expect(decodedChunks).toMatchInlineSnapshot(`
         [
-          "data: {"type":"start"}
+          "data: {"type":"start","messageId":"msg-2"}
 
         ",
           "data: {"type":"start-step"}
